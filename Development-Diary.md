@@ -1,0 +1,1 @@
+Pointers while developing the app
